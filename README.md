@@ -1,1 +1,0 @@
-# Fujairah-municipality
